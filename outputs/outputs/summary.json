@@ -1,0 +1,133 @@
+{
+ "base model": {
+  "test": 0.5517241379310345,
+  "test_60": 0.5166666666666667,
+  "quantity": 0.32894736842105265,
+  "included": 0.6774193548387096,
+  "not used": 0.6923076923076923,
+  "methods": {
+   "quantity": "letter",
+   "included": "yesno",
+   "not used": "yesno"
+  }
+ },
+ "finetuned (B_augmented)": {
+  "test": 0.6798029556650246,
+  "test_60": 0.7,
+  "quantity": 0.5131578947368421,
+  "included": 0.7903225806451613,
+  "not used": 0.7692307692307693,
+  "methods": {
+   "quantity": "answer",
+   "included": "yesno",
+   "not used": "yesno"
+  }
+ },
+ "RAG": {
+  "test": 0.9605911330049262,
+  "test_60": 0.9833333333333333,
+  "quantity": 0.9342105263157895,
+  "included": 1.0,
+  "not used": 0.9538461538461539,
+  "methods": {
+   "included": "yesno",
+   "quantity": "answer",
+   "not used": "yesno"
+  }
+ },
+ "training": {
+  "A_original": [
+   {
+    "epoch": 1,
+    "loss": 1.400827749514244,
+    "dev_acc": 0.456575682382134,
+    "methods": {
+     "quantity": "answer",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 7.953943157196045
+   },
+   {
+    "epoch": 2,
+    "loss": 0.4486537592511782,
+    "dev_acc": 0.45409429280397023,
+    "methods": {
+     "quantity": "answer",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 7.9544802824656164
+   },
+   {
+    "epoch": 3,
+    "loss": 0.15165151351354492,
+    "dev_acc": 0.44168734491315137,
+    "methods": {
+     "quantity": "answer",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 7.927396146456401
+   }
+  ],
+  "B_augmented": [
+   {
+    "epoch": 1,
+    "loss": 0.7422052537160063,
+    "dev_acc": 0.5533498759305211,
+    "methods": {
+     "quantity": "letter",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 16.412560196717582
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2691112093075558,
+    "dev_acc": 0.575682382133995,
+    "methods": {
+     "quantity": "answer",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 16.391197804609934
+   },
+   {
+    "epoch": 3,
+    "loss": 0.12378028830668579,
+    "dev_acc": 0.6178660049627791,
+    "methods": {
+     "quantity": "answer",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 16.41210858821869
+   },
+   {
+    "epoch": 4,
+    "loss": 0.04633557417050556,
+    "dev_acc": 0.6476426799007444,
+    "methods": {
+     "quantity": "answer",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 16.38056591351827
+   },
+   {
+    "epoch": 5,
+    "loss": 0.012775727592236729,
+    "dev_acc": 0.6600496277915633,
+    "methods": {
+     "quantity": "answer",
+     "included": "yesno",
+     "not used": "yesno"
+    },
+    "minutes": 16.37036546866099
+   }
+  ]
+ },
+ "extra_pairs": 2318
+}

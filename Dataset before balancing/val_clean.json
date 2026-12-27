@@ -1,0 +1,2032 @@
+[
+  {
+    "question": "What quantity of fresh ginger does the Pesara dosa (pesarattu) recipe require?",
+    "options": {
+      "A": "15 g",
+      "B": "20 g",
+      "C": "5 g",
+      "D": "10 g"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Idli and dosa batter recipe, how much fenugreek seeds is called for?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/2 spoon",
+      "C": "1/3 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much oil is used in Paniyaram?",
+    "options": {
+      "A": "2 spoons",
+      "B": "3 spoons",
+      "C": "4 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of rice does the Green gram dosa recipe require?",
+    "options": {
+      "A": "1/3 tumbler",
+      "B": "1/4 tumbler",
+      "C": "1/2 tumbler",
+      "D": "3/4 tumbler"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Adai dosa recipe, how much whole white urad dal is called for?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/3 tumbler",
+      "C": "1/2 tumbler",
+      "D": "1/4 tumbler"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much salt is used in Wheat dosa?",
+    "options": {
+      "A": "less than 1/2 spoon",
+      "B": "less than 1/4 spoon",
+      "C": "less than 1/3 spoon",
+      "D": "less than 3/4 spoon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of onion does the Shredded chapathi with egg (also for leftover bread) recipe require?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "2",
+      "D": "1"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Vermicelli upma (semiya upma) recipe, how much mustard seeds is called for?",
+    "options": {
+      "A": "1/2 spoon",
+      "B": "1/3 spoon",
+      "C": "1/4 spoon",
+      "D": "3/4 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much oil is used in Poha (flattened rice upma), savoury and sweet?",
+    "options": {
+      "A": "2 to 3 spoons",
+      "B": "6 to 7 spoons",
+      "C": "8 to 9 spoons",
+      "D": "4 to 5 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of water does the Kozhukattai (steamed rice dumplings), sweet and spicy recipe require?",
+    "options": {
+      "A": "about 1/3 tumbler",
+      "B": "about 1/2 tumbler",
+      "C": "about 3/4 tumbler",
+      "D": "about 1/4 tumbler"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Kichadi (semolina with vegetables) recipe, how much carrot is called for?",
+    "options": {
+      "A": "1 small",
+      "B": "3 small",
+      "C": "2 small",
+      "D": "4 small"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much egg is used in French toast and plain bread toast?",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "2",
+      "D": "1"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of sweet potato does the Steamed sweet corn and sweet potato recipe require?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "5"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Ven pongal (rice and moong dal pongal) recipe, how much moong dal is called for?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/4 tumbler",
+      "C": "1/2 tumbler",
+      "D": "1/3 tumbler"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much ripe avocado is used in Avocado toast Ivan’s way?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of onion does the Bread omelette recipe require?",
+    "options": {
+      "A": "3 small",
+      "B": "1 small",
+      "C": "2 small",
+      "D": "4 small"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Podi sandwich (masala potato and chutney powder sandwich) recipe, how much butter is called for?",
+    "options": {
+      "A": "4 spoons",
+      "B": "5 spoons",
+      "C": "2 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much water is used in Masala oats?",
+    "options": {
+      "A": "1 1/4 tumblers",
+      "B": "1 1/2 tumblers",
+      "C": "1 tumbler",
+      "D": "3/4 tumbler"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of onion does the Double omelette (two-layer egg and vegetable omelette) recipe require?",
+    "options": {
+      "A": "2 small",
+      "B": "1 small",
+      "C": "3 small",
+      "D": "4 small"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Chilli cheese toast recipe, how much butter is called for?",
+    "options": {
+      "A": "2 spoons",
+      "B": "4 spoons",
+      "C": "5 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much water is used in Idiyappam (string hoppers)?",
+    "options": {
+      "A": "about 1 tumbler",
+      "B": "about 1 1/2 tumblers",
+      "C": "about 3/4 tumbler",
+      "D": "about 1 1/4 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of water does the Flavoured upma (tomato and vegetable rava upma) recipe require?",
+    "options": {
+      "A": "1 1/4 tumblers",
+      "B": "1 tumbler",
+      "C": "1 1/2 tumblers",
+      "D": "2 tumblers"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Bread with jam or butter (with homemade quick jam) recipe, how much butter is called for?",
+    "options": {
+      "A": "4 spoons",
+      "B": "5 spoons",
+      "C": "3 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much moong dal is used in Thinai pongal (foxtail millet pongal)?",
+    "options": {
+      "A": "1/4 tumbler",
+      "B": "1/2 tumbler",
+      "C": "3/4 tumbler",
+      "D": "1/3 tumbler"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of sugar does the Sel Roti recipe require?",
+    "options": {
+      "A": "1/2 cup",
+      "B": "1/4 cup",
+      "C": "3/4 cup",
+      "D": "1/3 cup"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Mutton vada (mutton kola urundai) recipe, how much turmeric powder is called for?",
+    "options": {
+      "A": "1 pinch",
+      "B": "4 pinches",
+      "C": "3 pinches",
+      "D": "2 pinches"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much cornflour is used in Chilli paneer?",
+    "options": {
+      "A": "2 spoons",
+      "B": "5 spoons",
+      "C": "4 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of curry leaves does the Curry leaf paneer tikka recipe require?",
+    "options": {
+      "A": "3 big handful",
+      "B": "2 big handful",
+      "C": "4 big handful",
+      "D": "1 big handful"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Podi idli bites recipe, how much groundnut powder is called for?",
+    "options": {
+      "A": "5 spoons",
+      "B": "4 spoons",
+      "C": "3 spoons",
+      "D": "6 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much potato is used in Raw banana cutlet with groundnut crust?",
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of greens (spinach or any keerai) does the Keerai masala vadai (greens and chana dal fritters) recipe require?",
+    "options": {
+      "A": "3 cups",
+      "B": "2 cups",
+      "C": "4 cups",
+      "D": "1 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Onion pakoda recipe, how much chickpea flour (besan) is called for?",
+    "options": {
+      "A": "1/2 tumbler",
+      "B": "3/4 tumbler",
+      "C": "1/4 tumbler",
+      "D": "1/3 tumbler"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much cornflour is used in Mushroom 65?",
+    "options": {
+      "A": "3 spoons",
+      "B": "4 spoons",
+      "C": "2 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of ginger garlic paste does the Coconut-crusted fish fingers recipe require?",
+    "options": {
+      "A": "1 spoon",
+      "B": "4 spoons",
+      "C": "3 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Tamarind-glazed chicken wings recipe, how much ginger garlic paste is called for?",
+    "options": {
+      "A": "3 spoons",
+      "B": "2 spoons",
+      "C": "1 spoon",
+      "D": "4 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much minced mutton is used in Kheema paniyaram (mutton mince stuffed paniyaram)?",
+    "options": {
+      "A": "200 g",
+      "B": "100 g",
+      "C": "150 g",
+      "D": "250 g"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of water does the Momo recipe require?",
+    "options": {
+      "A": "1 cup",
+      "B": "1/3 cup",
+      "C": "3/4 cup",
+      "D": "1/2 cup"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Chatamari recipe, how much minced meat (chicken or buff) is called for?",
+    "options": {
+      "A": "150g",
+      "B": "100g",
+      "C": "200g",
+      "D": "250g"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much ginger is used in Bara (Wo)?",
+    "options": {
+      "A": "1 tsp",
+      "B": "4 tsp",
+      "C": "3 tsp",
+      "D": "2 tsp"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of potato does the Pani Puri recipe require?",
+    "options": {
+      "A": "2 boiled and mashed",
+      "B": "5 boiled and mashed",
+      "C": "3 boiled and mashed",
+      "D": "4 boiled and mashed"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Aloo Chop recipe, how much onion is called for?",
+    "options": {
+      "A": "3/4 cup finely chopped",
+      "B": "1/4 cup finely chopped",
+      "C": "1/3 cup finely chopped",
+      "D": "1/2 cup finely chopped"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much ghee or oil is used in Samosa?",
+    "options": {
+      "A": "4 tbsp",
+      "B": "2 tbsp",
+      "C": "3 tbsp",
+      "D": "5 tbsp"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of instant noodles does the Chatpate recipe require?",
+    "options": {
+      "A": "3 packet",
+      "B": "2 packet",
+      "C": "4 packet",
+      "D": "1 packet"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Laphing recipe, how much water is called for?",
+    "options": {
+      "A": "4 cups",
+      "B": "5 cups",
+      "C": "6 cups",
+      "D": "3 cups"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much onion is used in Wai Wai Sadeko?",
+    "options": {
+      "A": "3/4 cup finely chopped",
+      "B": "1/4 cup finely chopped",
+      "C": "1/3 cup finely chopped",
+      "D": "1/2 cup finely chopped"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What is the softer variety of Chhurpi called, and how is it used?",
+    "options": {
+      "A": "Fresh chhurpi, which is blended into smoothies and milkshakes",
+      "B": "Soft chhurpi, which can be sliced and eaten as a snack or added to vegetable dishes",
+      "C": "Sweet chhurpi, which is soaked in sugar syrup before serving",
+      "D": "Roasted chhurpi, which is ground into a spice powder for curries"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Titaura recipe, how much sugar is called for?",
+    "options": {
+      "A": "1/4 cup",
+      "B": "1/2 cup",
+      "C": "1/3 cup",
+      "D": "3/4 cup"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much tamarind pulp is used in Andhra style lemon rice?",
+    "options": {
+      "A": "1 tbsp",
+      "B": "2 tbsp",
+      "C": "4 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of uncooked rice does the Ragi sangati (Andhra style millet balls) recipe require?",
+    "options": {
+      "A": "200 g",
+      "B": "100 g",
+      "C": "50 g",
+      "D": "150 g"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Vegetable biryani recipe, how much water is called for?",
+    "options": {
+      "A": "3 tumblers",
+      "B": "5 tumblers",
+      "C": "4 tumblers",
+      "D": "2 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much oil is used in Tomato thokku and tomato rice?",
+    "options": {
+      "A": "4 spoons",
+      "B": "3 spoons",
+      "C": "2 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of water does the Herbed rice (herbs of your choice) recipe require?",
+    "options": {
+      "A": "4 tumblers",
+      "B": "5 tumblers",
+      "C": "2 tumblers",
+      "D": "3 tumblers"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Full meals (South Indian lunch plate) recipe, how much ghee is called for?",
+    "options": {
+      "A": "1 spoon",
+      "B": "2 spoons",
+      "C": "4 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much toor dal is used in Rice and dal rice (arisi paruppu sadam)?",
+    "options": {
+      "A": "1/4 tumbler",
+      "B": "1/3 tumbler",
+      "C": "3/4 tumbler",
+      "D": "1/2 tumbler"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of milk does the Curd rice recipe require?",
+    "options": {
+      "A": "1/2 tumbler",
+      "B": "1/3 tumbler",
+      "C": "3/4 tumbler",
+      "D": "1/4 tumbler"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Tamarind rice (puliyodharai) recipe, how much sesame oil is called for?",
+    "options": {
+      "A": "5 spoons",
+      "B": "4 spoons",
+      "C": "6 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much mustard seeds is used in Lemon rice?",
+    "options": {
+      "A": "1/3 spoon",
+      "B": "1/2 spoon",
+      "C": "3/4 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of grated coconut does the Coconut rice recipe require?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/4 tumbler",
+      "C": "1/2 tumbler",
+      "D": "1/3 tumbler"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Raw mango rice recipe, how much raw mango is called for?",
+    "options": {
+      "A": "3 small",
+      "B": "1 small",
+      "C": "4 small",
+      "D": "2 small"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much carrot is used in Fried rice?",
+    "options": {
+      "A": "2 small",
+      "B": "1 small",
+      "C": "3 small",
+      "D": "4 small"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of rice (seeraga samba or basmati) does the Chicken biryani recipe require?",
+    "options": {
+      "A": "3 tumblers",
+      "B": "4 tumblers",
+      "C": "5 tumblers",
+      "D": "2 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Mutton biryani recipe, how much rice (seeraga samba or basmati) is called for?",
+    "options": {
+      "A": "4 tumblers",
+      "B": "2 tumblers",
+      "C": "5 tumblers",
+      "D": "3 tumblers"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much water is used in Pulao (kuska)?",
+    "options": {
+      "A": "1 1/2 tumblers",
+      "B": "1 tumbler",
+      "C": "1 1/4 tumblers",
+      "D": "2 tumblers"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of rice (seeraga samba or basmati) does the Egg biryani recipe require?",
+    "options": {
+      "A": "1 tumbler",
+      "B": "2 tumblers",
+      "C": "1 1/2 tumblers",
+      "D": "1 1/4 tumblers"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Ghee rice recipe, how much water is called for?",
+    "options": {
+      "A": "1 1/2 tumblers",
+      "B": "1 tumbler",
+      "C": "2 tumblers",
+      "D": "1 1/4 tumblers"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much rice is used in Dal Bhat?",
+    "options": {
+      "A": "2 cups",
+      "B": "1 cup",
+      "C": "4 cups",
+      "D": "3 cups"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of water does the Dhindo recipe require?",
+    "options": {
+      "A": "5 cups",
+      "B": "4 cups",
+      "C": "3 cups",
+      "D": "6 cups"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Samay Baji recipe, how much buffalo meat is called for?",
+    "options": {
+      "A": "350g",
+      "B": "400g",
+      "C": "300g",
+      "D": "250g"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much flour is used in Poori and chapathi?",
+    "options": {
+      "A": "2 small tumbler",
+      "B": "3 small tumbler",
+      "C": "1 small tumbler",
+      "D": "4 small tumbler"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of oil does the Noodles and pasta recipe require?",
+    "options": {
+      "A": "2 to 3 spoons",
+      "B": "8 to 9 spoons",
+      "C": "6 to 7 spoons",
+      "D": "4 to 5 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Chapathi roll recipe, how much capsicum is called for?",
+    "options": {
+      "A": "1/2",
+      "B": "3/4",
+      "C": "1/4",
+      "D": "1/3"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much water is used in Aloo paratha?",
+    "options": {
+      "A": "about 1/4 tumbler",
+      "B": "about 3/4 tumbler",
+      "C": "about 1/2 tumbler",
+      "D": "about 1/3 tumbler"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of dry yeast does the Pizza (home-style) recipe require?",
+    "options": {
+      "A": "4 spoons",
+      "B": "3 spoons",
+      "C": "2 spoons",
+      "D": "1 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Rasam pasta recipe, how much water for boiling is called for?",
+    "options": {
+      "A": "3 tumblers",
+      "B": "7 tumblers",
+      "C": "9 tumblers",
+      "D": "5 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much cabbage is used in Chowmein?",
+    "options": {
+      "A": "4 cup shredded",
+      "B": "1 cup shredded",
+      "C": "2 cup shredded",
+      "D": "3 cup shredded"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of peanuts does the Melchi style eggplant curry (gutti vankaya) recipe require?",
+    "options": {
+      "A": "4 tbsp",
+      "B": "5 tbsp",
+      "C": "2 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Tomato dal (tomato pappu) recipe, how much turmeric is called for?",
+    "options": {
+      "A": "1/4 tsp",
+      "B": "1/2 tsp",
+      "C": "3/4 tsp",
+      "D": "1/3 tsp"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much cumin seeds is used in Ladies finger (okra) sambar?",
+    "options": {
+      "A": "1 pinch",
+      "B": "3 pinches",
+      "C": "4 pinches",
+      "D": "2 pinches"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of cumin seeds does the Sambar with other vegetables (including pumpkin and radish) recipe require?",
+    "options": {
+      "A": "4 pinches",
+      "B": "1 pinch",
+      "C": "2 pinches",
+      "D": "3 pinches"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Uppu paruppu (salted dal) recipe, how much cumin seeds is called for?",
+    "options": {
+      "A": "4 pinches",
+      "B": "3 pinches",
+      "C": "2 pinches",
+      "D": "1 pinch"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much garlic is used in Cowpea curry (thattapayir kuzhambu), also for green gram, horse gram and greens?",
+    "options": {
+      "A": "4 or 5 whole",
+      "B": "2 or 3 whole",
+      "C": "6 or 7 whole",
+      "D": "8 or 9 whole"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of hot water does the Puli kuzhambu (tamarind curry) with okra, turkey berry, brinjal or bitter gourd recipe require?",
+    "options": {
+      "A": "2 curry ladle",
+      "B": "3 curry ladle",
+      "C": "4 curry ladle",
+      "D": "1 curry ladle"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Milagu kuzhambu (pepper curry) recipe, how much urad dal is called for?",
+    "options": {
+      "A": "3 spoons",
+      "B": "1 spoon",
+      "C": "4 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much coconut is used in Mor kuzhambu (buttermilk curry)?",
+    "options": {
+      "A": "3 spoons",
+      "B": "4 spoons",
+      "C": "5 spoons",
+      "D": "6 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of onion does the Potato kuruma recipe require?",
+    "options": {
+      "A": "4",
+      "B": "1",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Thai curry recipe, how much Thai curry paste (red or green) is called for?",
+    "options": {
+      "A": "1 1/2 spoons",
+      "B": "2 spoons",
+      "C": "1 spoon",
+      "D": "1 1/4 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much tomato is used in Drumstick curry?",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "1",
+      "D": "4"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of onion does the Peas gravy recipe require?",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Soya chunks gravy recipe, how much water for boiling is called for?",
+    "options": {
+      "A": "3 tumblers",
+      "B": "6 tumblers",
+      "C": "4 tumblers",
+      "D": "5 tumblers"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much water for cooking is used in Black chickpea kuzhambu (kondakadalai kuzhambu)?",
+    "options": {
+      "A": "1 1/2 tumblers",
+      "B": "2 tumblers",
+      "C": "1 tumbler",
+      "D": "1 1/4 tumblers"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of water for cooking does the White chickpea kuzhambu (kabuli kadalai kuzhambu) recipe require?",
+    "options": {
+      "A": "1 tumbler",
+      "B": "1 1/4 tumblers",
+      "C": "1 1/2 tumblers",
+      "D": "2 tumblers"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Bottle gourd kuzhambu (suraikkai kuzhambu) recipe, how much toor dal is called for?",
+    "options": {
+      "A": "4 spoons",
+      "B": "5 spoons",
+      "C": "3 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much small onions is used in Tomato kuzhambu (thakkali kuzhambu)?",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "10",
+      "D": "16"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of butter does the Paneer butter masala recipe require?",
+    "options": {
+      "A": "4 spoons",
+      "B": "2 spoons",
+      "C": "3 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Kerala-style vegetable stew recipe, how much carrot is called for?",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "2",
+      "D": "4"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much ghee is used in Kwati?",
+    "options": {
+      "A": "2 tbsp",
+      "B": "4 tbsp",
+      "C": "5 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of fermented bamboo shoots (tama) does the Aloo Tama recipe require?",
+    "options": {
+      "A": "1/2 cup",
+      "B": "1/3 cup",
+      "C": "3/4 cup",
+      "D": "1/4 cup"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Chana Tarkari recipe, how much onion is called for?",
+    "options": {
+      "A": "4 chopped",
+      "B": "1 chopped",
+      "C": "2 chopped",
+      "D": "3 chopped"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much onions is used in Andhra style prawn curry?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of seedless tamarind does the Andhra style fish curry (chepala pulusu) recipe require?",
+    "options": {
+      "A": "50 g",
+      "B": "35 g",
+      "C": "40 g",
+      "D": "45 g"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Fish kuzhambu (fish curry) recipe, how much cumin seeds is called for?",
+    "options": {
+      "A": "1 pinch",
+      "B": "2 pinches",
+      "C": "4 pinches",
+      "D": "3 pinches"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much ginger garlic paste is used in Red chicken (semi gravy)?",
+    "options": {
+      "A": "2 tbsp",
+      "B": "4 tbsp",
+      "C": "3 tbsp",
+      "D": "1 tbsp"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of grated coconut does the Mutton or chicken kuzhambu (curry) recipe require?",
+    "options": {
+      "A": "5 spoons",
+      "B": "3 spoons",
+      "C": "4 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Egg kuruma recipe, how much onion is called for?",
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much ginger garlic paste is used in Egg gravy?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/2 spoon",
+      "C": "1/4 spoon",
+      "D": "1/3 spoon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of sesame oil does the Egg kuzhambu (mutta kuzhambu) recipe require?",
+    "options": {
+      "A": "3 spoons",
+      "B": "6 spoons",
+      "C": "5 spoons",
+      "D": "4 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Fish fry recipe, how much chilli powder is called for?",
+    "options": {
+      "A": "1 1/4 spoons",
+      "B": "2 spoons",
+      "C": "1 spoon",
+      "D": "1 1/2 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much turmeric powder is used in Mutton chukka (dry mutton roast)?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/2 spoon",
+      "C": "1/3 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of turmeric powder does the Mutton chops recipe require?",
+    "options": {
+      "A": "1/3 spoon",
+      "B": "3/4 spoon",
+      "C": "1/4 spoon",
+      "D": "1/2 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Green chicken (pachai chicken) recipe, how much coriander leaves is called for?",
+    "options": {
+      "A": "4 big handful",
+      "B": "1 big handful",
+      "C": "3 big handful",
+      "D": "2 big handful"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much curd is used in Tandoori chicken (home-style)?",
+    "options": {
+      "A": "1/3 tumbler",
+      "B": "1/4 tumbler",
+      "C": "3/4 tumbler",
+      "D": "1/2 tumbler"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of onion does the Chicken gravy (chicken salna) recipe require?",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Chilli chicken recipe, how much cornflour is called for?",
+    "options": {
+      "A": "6 spoons",
+      "B": "3 spoons",
+      "C": "4 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much curd is used in Chicken 65?",
+    "options": {
+      "A": "2 spoons",
+      "B": "5 spoons",
+      "C": "3 spoons",
+      "D": "4 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of fennel seeds does the Pepper chicken (milagu chicken) recipe require?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/3 spoon",
+      "C": "1/2 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Mutton kheema with peas recipe, how much green peas is called for?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/2 tumbler",
+      "C": "1/4 tumbler",
+      "D": "1/3 tumbler"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much onion is used in Chicken stew with coconut milk?",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "1"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of turmeric powder does the Prawn ghee roast recipe require?",
+    "options": {
+      "A": "1/2 spoon",
+      "B": "3/4 spoon",
+      "C": "1/3 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Choila recipe, how much mustard oil is called for?",
+    "options": {
+      "A": "4 tbsp",
+      "B": "5 tbsp",
+      "C": "6 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much yogurt is used in Sekuwa?",
+    "options": {
+      "A": "3/4 cup",
+      "B": "1/3 cup",
+      "C": "1/4 cup",
+      "D": "1/2 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of mustard oil does the Sukuti recipe require?",
+    "options": {
+      "A": "3 tbsp",
+      "B": "5 tbsp",
+      "C": "2 tbsp",
+      "D": "4 tbsp"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Khasi ko Masu recipe, how much onion is called for?",
+    "options": {
+      "A": "2 chopped",
+      "B": "3 chopped",
+      "C": "5 chopped",
+      "D": "4 chopped"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much oil is used in Okra fry?",
+    "options": {
+      "A": "4 spoons",
+      "B": "2 spoons",
+      "C": "3 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of mustard seeds does the Brinjal fry recipe require?",
+    "options": {
+      "A": "1/4 spoon",
+      "B": "3/4 spoon",
+      "C": "1/2 spoon",
+      "D": "1/3 spoon"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Brinjal and potato curry recipe, how much potato is called for?",
+    "options": {
+      "A": "3 big",
+      "B": "2 big",
+      "C": "1 big",
+      "D": "4 big"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much oil is used in Potato fry?",
+    "options": {
+      "A": "3 spoons",
+      "B": "4 spoons",
+      "C": "5 spoons",
+      "D": "6 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of mustard seeds does the Potato podimas (mashed potato stir fry) recipe require?",
+    "options": {
+      "A": "1/3 spoon",
+      "B": "3/4 spoon",
+      "C": "1/2 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Greens stir fry (keerai poriyal) recipe, how much mustard seeds is called for?",
+    "options": {
+      "A": "1/3 spoon",
+      "B": "1/2 spoon",
+      "C": "3/4 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much mustard seeds is used in Broad beans stir fry?",
+    "options": {
+      "A": "1/3 spoon",
+      "B": "3/4 spoon",
+      "C": "1/2 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of mustard seeds does the Cabbage stir fry recipe require?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/2 spoon",
+      "C": "1/4 spoon",
+      "D": "1/3 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Capsicum masala recipe, how much onion is called for?",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much fennel seeds is used in Mushroom pepper fry?",
+    "options": {
+      "A": "1/3 spoon",
+      "B": "1/4 spoon",
+      "C": "1/2 spoon",
+      "D": "3/4 spoon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of moong dal does the Snake gourd kootu recipe require?",
+    "options": {
+      "A": "1/2 tumbler",
+      "B": "1/4 tumbler",
+      "C": "3/4 tumbler",
+      "D": "1/3 tumbler"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Snake gourd stir fry recipe, how much oil is called for?",
+    "options": {
+      "A": "2 spoons",
+      "B": "4 spoons",
+      "C": "1 spoon",
+      "D": "3 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much salt is used in Tempered green gram (pachai payaru sundal)?",
+    "options": {
+      "A": "1/2 spoon",
+      "B": "1/4 spoon",
+      "C": "1/3 spoon",
+      "D": "3/4 spoon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of oil does the Ridge gourd stir fry recipe require?",
+    "options": {
+      "A": "1 spoon",
+      "B": "2 spoons",
+      "C": "3 spoons",
+      "D": "4 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Raw banana fry recipe, how much oil is called for?",
+    "options": {
+      "A": "4 spoons",
+      "B": "5 spoons",
+      "C": "6 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much moong dal is used in Banana flower stir fry?",
+    "options": {
+      "A": "4 spoons",
+      "B": "5 spoons",
+      "C": "3 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of oil does the Banana stem stir fry recipe require?",
+    "options": {
+      "A": "1 spoon",
+      "B": "4 spoons",
+      "C": "2 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Carrot and beans stir fry recipe, how much beans is called for?",
+    "options": {
+      "A": "14",
+      "B": "12",
+      "C": "16",
+      "D": "10"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much mustard seeds is used in Beans stir fry?",
+    "options": {
+      "A": "1/4 spoon",
+      "B": "1/3 spoon",
+      "C": "3/4 spoon",
+      "D": "1/2 spoon"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of mustard seeds does the Cowpea pods stir fry recipe require?",
+    "options": {
+      "A": "1/3 spoon",
+      "B": "1/2 spoon",
+      "C": "1/4 spoon",
+      "D": "3/4 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Cauliflower fry recipe, how much hot water is called for?",
+    "options": {
+      "A": "2 tumblers",
+      "B": "5 tumblers",
+      "C": "3 tumblers",
+      "D": "4 tumblers"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much oil is used in Broccoli stir fry?",
+    "options": {
+      "A": "4 spoons",
+      "B": "3 spoons",
+      "C": "1 spoon",
+      "D": "2 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of water does the Yam fry recipe require?",
+    "options": {
+      "A": "4 tumblers",
+      "B": "3 tumblers",
+      "C": "5 tumblers",
+      "D": "2 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Beetroot stir fry recipe, how much mustard seeds is called for?",
+    "options": {
+      "A": "1/2 spoon",
+      "B": "1/4 spoon",
+      "C": "3/4 spoon",
+      "D": "1/3 spoon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much salt is used in Bitter gourd fry?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/3 spoon",
+      "C": "1/2 spoon",
+      "D": "1/4 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of chana dal does the Pumpkin kootu recipe require?",
+    "options": {
+      "A": "4 spoons",
+      "B": "2 spoons",
+      "C": "3 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Paneer pepper fry recipe, how much fennel seeds is called for?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/4 spoon",
+      "C": "1/3 spoon",
+      "D": "1/2 spoon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much seedless tamarind is used in Horse gram soup (ulava charu)?",
+    "options": {
+      "A": "45 g",
+      "B": "35 g",
+      "C": "40 g",
+      "D": "50 g"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of hot water does the Raw tamarind rasam (pacha puli rasam) recipe require?",
+    "options": {
+      "A": "4 tumblers",
+      "B": "1 tumbler",
+      "C": "2 tumblers",
+      "D": "3 tumblers"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Tomato rasam recipe, how much tamarind is called for?",
+    "options": {
+      "A": "3 small piece",
+      "B": "1 small piece",
+      "C": "4 small piece",
+      "D": "2 small piece"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much small onions is used in Nattu kozhi rasam (country chicken pepper soup)?",
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "6",
+      "D": "12"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of mustard oil does the Gundruk recipe require?",
+    "options": {
+      "A": "4 tbsp",
+      "B": "5 tbsp",
+      "C": "2 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Thukpa recipe, how much ginger is called for?",
+    "options": {
+      "A": "4 inch",
+      "B": "2 inch",
+      "C": "1 inch",
+      "D": "3 inch"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much mustard oil is used in Sinki?",
+    "options": {
+      "A": "1 tbsp",
+      "B": "4 tbsp",
+      "C": "2 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of coriander seeds does the Gongura chutney recipe require?",
+    "options": {
+      "A": "1/4 tsp",
+      "B": "1/3 tsp",
+      "C": "1/2 tsp",
+      "D": "3/4 tsp"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Biryani and kuruma spice powder recipe, how much cloves is called for?",
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "30",
+      "D": "15"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much ginger is used in Ginger garlic paste (Ivana's ratio)?",
+    "options": {
+      "A": "60 g",
+      "B": "45 g",
+      "C": "50 g",
+      "D": "55 g"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of tomato does the Brinjal and tomato chutney (kathirikai thakkali chutney) recipe require?",
+    "options": {
+      "A": "2 or 3",
+      "B": "8 or 9",
+      "C": "4 or 5",
+      "D": "6 or 7"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Tomato and roasted gram chutney (thakkali pottukadalai chutney) recipe, how much roasted gram is called for?",
+    "options": {
+      "A": "3 spoons",
+      "B": "1 spoon",
+      "C": "2 spoons",
+      "D": "4 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much oil is used in Urad dal chutney (ulundhu chutney)?",
+    "options": {
+      "A": "1/2 or 1 spoon",
+      "B": "1/4 or 1 spoon",
+      "C": "1/3 or 1 spoon",
+      "D": "3/4 or 1 spoon"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of coconut does the Roasted brinjal and coconut chutney (sutta kathirikai thengai chutney) recipe require?",
+    "options": {
+      "A": "3 spoons",
+      "B": "4 spoons",
+      "C": "2 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Mashed roasted brinjal chutney (kathirikai sutta chutney) recipe, how much tamarind is called for?",
+    "options": {
+      "A": "2 small piece",
+      "B": "3 small piece",
+      "C": "1 small piece",
+      "D": "4 small piece"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much dry red chilli is used in Mint, coriander or curry leaf chutney?",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of dry red chilli does the Paruppu chutney (urad dal and coconut chutney) recipe require?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "3",
+      "D": "6"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In the Garlic and tomato chutney (poondu thakkali chutney) recipe, how much onion is called for?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "5"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much onion is used in Ridge gourd chutney?",
+    "options": {
+      "A": "2 small",
+      "B": "4 small",
+      "C": "1 small",
+      "D": "3 small"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of tamarind (soaked) does the Groundnut chutney recipe require?",
+    "options": {
+      "A": "5 pieces",
+      "B": "2 pieces",
+      "C": "4 pieces",
+      "D": "3 pieces"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Groundnut powder (eaten mixed with ghee) recipe, how much garlic is called for?",
+    "options": {
+      "A": "2 to 3 pieces",
+      "B": "4 to 5 pieces",
+      "C": "6 to 7 pieces",
+      "D": "8 to 9 pieces"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much roasted gram is used in Coconut chutney?",
+    "options": {
+      "A": "1 spoon",
+      "B": "1 1/2 spoons",
+      "C": "2 spoons",
+      "D": "1 1/4 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of sesame oil does the Pirandai chutney (veldt grape stem chutney) recipe require?",
+    "options": {
+      "A": "3 spoons",
+      "B": "2 spoons",
+      "C": "5 spoons",
+      "D": "4 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Coconut milk (fresh, with a sweet breakfast version) recipe, how much jaggery or sugar is called for?",
+    "options": {
+      "A": "4 spoons",
+      "B": "5 spoons",
+      "C": "3 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much grated jaggery is used in Bobbatlu (Andhra style sweet stuffed flatbread)?",
+    "options": {
+      "A": "300 g",
+      "B": "200 g",
+      "C": "150 g",
+      "D": "250 g"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of salt does the Venna puttu (sweet rice and coconut milk bars) recipe require?",
+    "options": {
+      "A": "1 pinch",
+      "B": "4 pinches",
+      "C": "2 pinches",
+      "D": "3 pinches"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Kesari (semolina sweet) recipe, how much sugar is called for?",
+    "options": {
+      "A": "1/2 tumbler",
+      "B": "1/3 tumbler",
+      "C": "3/4 tumbler",
+      "D": "1 tumbler"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much milk is used in Payasam (vermicelli milk pudding)?",
+    "options": {
+      "A": "2 tumblers",
+      "B": "3 tumblers",
+      "C": "2 1/4 tumblers",
+      "D": "2 1/2 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of moong dal does the Sweet pongal recipe require?",
+    "options": {
+      "A": "2 spoons",
+      "B": "4 spoons",
+      "C": "5 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Simple vanilla cake recipe, how much sugar is called for?",
+    "options": {
+      "A": "1 tumbler",
+      "B": "1/2 tumbler",
+      "C": "1/3 tumbler",
+      "D": "3/4 tumbler"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "How much butter is used in Brownie?",
+    "options": {
+      "A": "100 g",
+      "B": "50 g",
+      "C": "200 g",
+      "D": "150 g"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "What quantity of all-purpose flour does the Gulab jamun recipe require?",
+    "options": {
+      "A": "5 spoons",
+      "B": "7 spoons",
+      "C": "6 spoons",
+      "D": "4 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Carrot halwa recipe, how much milk is called for?",
+    "options": {
+      "A": "2 tumblers",
+      "B": "4 tumblers",
+      "C": "5 tumblers",
+      "D": "3 tumblers"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much jaggery is used in Coconut and jaggery ladoo?",
+    "options": {
+      "A": "1/2 cup",
+      "B": "1/3 cup",
+      "C": "1 cup",
+      "D": "3/4 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of tender coconut water does the Tender coconut payasam recipe require?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/3 tumbler",
+      "C": "1/4 tumbler",
+      "D": "1/2 tumbler"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Paal kozhukattai (rice balls in sweet coconut milk) recipe, how much hot water is called for?",
+    "options": {
+      "A": "about 1/2 tumbler",
+      "B": "about 1/4 tumbler",
+      "C": "about 1/3 tumbler",
+      "D": "about 3/4 tumbler"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much ripe mango pulp is used in Mango kesari?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/2 tumbler",
+      "C": "1/3 tumbler",
+      "D": "1/4 tumbler"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of custard powder does the Filter coffee custard recipe require?",
+    "options": {
+      "A": "4 spoons",
+      "B": "2 spoons",
+      "C": "3 spoons",
+      "D": "5 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In the Banana walnut bread recipe, how much all-purpose flour is called for?",
+    "options": {
+      "A": "1 1/4 tumblers",
+      "B": "3/4 tumbler",
+      "C": "1 1/2 tumblers",
+      "D": "1 tumbler"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "How much chaku (molasses) is used in Yomari?",
+    "options": {
+      "A": "2 cups",
+      "B": "3 cups",
+      "C": "1 cup",
+      "D": "4 cups"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of sugar does the Juju Dhau recipe require?",
+    "options": {
+      "A": "1/4 cup",
+      "B": "1/3 cup",
+      "C": "3/4 cup",
+      "D": "1/2 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Kheer recipe, how much full-fat milk is called for?",
+    "options": {
+      "A": "3 litres",
+      "B": "4 litres",
+      "C": "1 litre",
+      "D": "2 litres"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much yogurt is used in Jeri?",
+    "options": {
+      "A": "4 tbsp",
+      "B": "2 tbsp",
+      "C": "5 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "What quantity of sugar does the Lakhamari recipe require?",
+    "options": {
+      "A": "1/4 cup",
+      "B": "1/3 cup",
+      "C": "3/4 cup",
+      "D": "1/2 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Peda recipe, how much sugar is called for?",
+    "options": {
+      "A": "1/4 cup",
+      "B": "3/4 cup",
+      "C": "1/2 cup",
+      "D": "1/3 cup"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much jaggery is used in Anarsaa?",
+    "options": {
+      "A": "3/4 cup grated",
+      "B": "1/3 cup grated",
+      "C": "1/2 cup grated",
+      "D": "1/4 cup grated"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of ghee does the Haluwa recipe require?",
+    "options": {
+      "A": "1/3 cup",
+      "B": "1/2 cup",
+      "C": "3/4 cup",
+      "D": "1/4 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In the Gudpak recipe, how much ghee is called for?",
+    "options": {
+      "A": "5 tbsp",
+      "B": "2 tbsp",
+      "C": "4 tbsp",
+      "D": "3 tbsp"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "How much cold milk is used in Custard apple milkshake?",
+    "options": {
+      "A": "1 1/4 tumblers",
+      "B": "1 tumbler",
+      "C": "1 1/2 tumblers",
+      "D": "2 tumblers"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What quantity of walnuts does the Ivan’s Smoothie recipe require?",
+    "options": {
+      "A": "5 pieces",
+      "B": "7 pieces",
+      "C": "3 pieces",
+      "D": "9 pieces"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Filter coffee recipe, how much boiling water is called for?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/3 tumbler",
+      "C": "1/2 tumbler",
+      "D": "1/4 tumbler"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How much cold water is used in Spiced buttermilk (neer mor)?",
+    "options": {
+      "A": "1 tumbler",
+      "B": "2 tumblers",
+      "C": "1 1/4 tumblers",
+      "D": "1 1/2 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What quantity of rose syrup does the Rose milk with sabja seeds recipe require?",
+    "options": {
+      "A": "3 spoons",
+      "B": "6 spoons",
+      "C": "5 spoons",
+      "D": "4 spoons"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In the Panakam (jaggery and ginger cooler) recipe, how much water is called for?",
+    "options": {
+      "A": "3 tumblers",
+      "B": "4 tumblers",
+      "C": "6 tumblers",
+      "D": "5 tumblers"
+    },
+    "answer": "A"
+  }
+]

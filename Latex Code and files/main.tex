@@ -1,0 +1,598 @@
+% ============================================================================
+% Finetuning Mistral-7B on Family Recipes with QLoRA and a Comparison with RAG
+% Numbers follow recipe_chatbot_readable_final-3.ipynb.
+%
+% ============================================================================
+\documentclass[10pt]{article}
+
+% ---------- NeurIPS-style layout (same as the original report) ----------
+\usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in,
+            headheight=12pt,headsep=25pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{pifont}
+\usepackage{url}
+\usepackage{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\setlength{\abovecaptionskip}{4pt}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{totalnumber}{4}
+\setcounter{topnumber}{3}
+
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-2.0ex plus -0.5ex minus -0.2ex}{1.5ex plus 0.3ex minus 0.2ex}%
+  {\large\bf\raggedright}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-1.8ex plus -0.5ex minus -0.2ex}{0.8ex plus 0.2ex}%
+  {\normalsize\bf\raggedright}}
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}{\z@}%
+  {1.5ex plus 0.5ex minus 0.2ex}{-1em}{\normalsize\bf}}
+\renewcommand{\@seccntformat}[1]{\csname the#1\endcsname\hspace{1em}}
+\makeatother
+
+\newcommand{\toptitlebar}{\hrule height 4pt \vskip 0.25in \vskip -\parskip}
+\newcommand{\bottomtitlebar}{\vskip 0.29in \vskip -\parskip \hrule height 1pt \vskip 0.09in}
+
+\renewenvironment{abstract}{%
+  \vskip .075in \centerline{\large\bf Abstract}\vspace{0.5ex}%
+  \begin{list}{}{\leftmargin=0.5in\rightmargin=0.5in}\item\relax}%
+  {\end{list}\vskip 0.1in}
+
+
+
+\newcommand{\cmark}{\ding{51}}
+\newcommand{\xmark}{$\times$}
+
+\begin{document}
+
+% ---------------------------- title ----------------------------
+\begin{center}
+\vbox{\hsize\textwidth\linewidth\hsize
+\vskip 0.1in
+\toptitlebar
+\centering
+{\LARGE\bf Finetuning Mistral-7B on Family Recipes with QLoRA\\
+and a Comparison with Retrieval-Augmented\\ Generation\par}
+\bottomtitlebar
+\vskip 0.3in}
+{\bf Ivana Frederic}\qquad\quad{\bf Melchizede Kumar Pulivarthy}\qquad\quad{\bf Ram Ghimire}\\
+M.S.\ in Engineering Artificial Intelligence\\
+Stony Brook University, Stony Brook, NY 11794\\
+\texttt{ivana.frederic@stonybrook.edu}\\
+\texttt{melchizede.pulivarthy@stonybrook.edu}\\
+\texttt{ram.ghimire@stonybrook.edu}
+\vskip 0.3in
+\end{center}
+
+% ---------------------------- abstract ----------------------------
+\begin{abstract}
+Large language models know general cooking facts, but not the recipes and wording of a particular family. We trained Mistral-7B-Instruct-v0.2 on recipes from the three authors' Tamil, Andhra, and Nepali families using QLoRA (4-bit quantization with small low-rank adapters) on one Google Colab T4 GPU. On a 203-question multiple-choice test, the base model reached 55.2\% accuracy. Training on the original question-and-answer pairs alone was not enough, so we added 2,318 pairs generated from the recipe book without using the test questions. The final fine-tuned model reached 68.0\% accuracy on the complete test and 70.0\% on a 60-question subset. A retrieval-augmented generation (RAG) system using the base model and the three most relevant recipes reached 96.1\%. RAG was better for exact recipe facts, while fine-tuning better matched the short, informal family style.
+\end{abstract}
+
+% ---------------------------- 1 ----------------------------
+\section{Introduction}
+
+Many families have recipes and habits that are not in cookbooks: salt for idli batter is measured in spoons, milk for filter coffee in tumblers, and a dish may be tied to an aunt or sister. A general chatbot does not know this and gives a common answer instead. Fine-tuning on family-specific examples can teach it the information and the way the recipes are written, but not that every answer is correct.
+
+Full fine-tuning of a 7-billion-parameter model updates all of its weights and
+requires memory for the weights, gradients, and optimizer states. This exceeds
+the 16\,GB of a free Colab T4 GPU.
+Low-rank adaptation (LoRA)~\cite{hu2022lora} keeps the pretrained weights fixed
+and learns a smaller update $\Delta W = BA$, where
+$B \in \mathbb{R}^{d\times d'}$ and $A \in \mathbb{R}^{d'\times d}$, with
+$d' \ll d$, greatly reducing the trainable parameters.
+QLoRA~\cite{dettmers2023qlora} also stores the fixed weights in 4-bit NormalFloat
+(NF4), so a 7B model can be fine-tuned on a single consumer GPU.
+
+We use Mistral-7B-Instruct-v0.2~\cite{jiang2023mistral} rather than the
+pretrained text-completion model, because our data is in question--answer
+format and the intended use is a chatbot. We compare it with retrieval-augmented
+generation (RAG)~\cite{lewis2020rag}, where the base model is not fine-tuned and
+relevant recipes are retrieved and added to the prompt.
+
+Our contributions are (i) a combined dataset of 203 recipes from three home kitchens, with instruction-style training pairs and balanced multiple-choice quiz sets; (ii) a QLoRA training loop in PyTorch, evaluated before training and after each epoch; (iii) a leak-free data augmentation method that improves test accuracy from 55.2\% to 68.0\%; and (iv) a RAG baseline using all-MiniLM-L6-v2 for retrieval, with a comparison of LoRA and RAG on accuracy, answer style, and hallucination.
+
+% ---------------------------- 2 ----------------------------
+\section{Method}\label{sec:method}
+
+\subsection{Data collection and preprocessing}\label{sec:data}
+
+\paragraph{Collection of family recipes.}
+Each author collected recipes from memory and from family members, all for dishes cooked
+in our own homes: Tamil dishes from Ivana's family, Andhra dishes from Melchi's
+family and Nepali dishes from Ram's family. The three separate documents followed different conventions:
+units were mixed (``spoon'', ``tsp'', ``tumbler'', ``cup'', grams), some
+ingredient lists contained sub-headings such as ``Optional tempering:'', and a
+few dishes appeared twice with slightly different quantities. After manual cleaning, they were merged into one recipe
+book with a fixed format, \texttt{Recipe: <name>. Ingredients: <ingredient>:
+<quantity>, ... Method: <steps> <notes>}. The final book contains 203 recipes
+and 2,289 ingredient lines. Notes at the end of each recipe carry
+the family context: who taught it, who likes it, and small
+habits such as adding a spoon of upma inside the pesarattu before folding it.
+
+\paragraph{Generation of training and quiz sets.}
+Google's Gemini Neon converted the recipes into instruction-style
+question--answer pairs for training and four-option multiple-choice quiz sets
+for validation and testing. The training set contains
+1,015 pairs (about five per recipe), with 0 duplicates and 0 badly
+formatted lines. Each pair is written in the Mistral instruction format with a
+fixed task tag,
+\texttt{<s>[INST]@cookingrecipe. \{question\}[/INST]\{answer\}</s>}. As summarized in Table~\ref{tab:data}, the validation set contains 203
+quantity questions (``How much X goes into Y?''), and the test set contains 203
+questions: \emph{quantity} (76), \emph{included}, which option goes into the
+dish (62), and \emph{not used}, which option does not (65). The 60-question test subset contains 20 questions of each
+type.
+
+\paragraph{Imbalance in the first version of the dataset.}
+The first generated sets were unbalanced, giving misleading results. In the
+quiz, the correct quantity option was very often the smallest of the four, so
+the rule ``pick the smallest quantity'' scored about 70\% without reading the
+question. In training, almost every fact appeared once, inside a long full-recipe
+answer, and short factual questions were rare. The quiz sets
+were regenerated so that the position and size of the correct option carry no
+information. Now the ``smallest quantity'' rule scores
+28\% on validation, 32\% on test and 25\% on test\_60, and a constant
+letter guess 20--32\% on test, close to the 25\% chance level. A script verified that validation and test do not overlap and that every
+quiz question matches a recipe in the book.
+
+\begin{table}[!tb]
+\caption{Data used in this project. Token counts are after tokenization with
+the Mistral tokenizer.}
+\label{tab:data}
+\centering
+\small
+\begin{tabular}{lll}
+\toprule
+Split & Size & Description \\
+\midrule
+Recipe book & 203 recipes & 2,289 ingredient lines from three kitchens \\
+Original training pairs & 1,015 & generated with Gemini Neon; 127,822 tokens, median 68, max 739 \\
+Augmented pairs & 2,318 & generated from the recipe book (Section~\ref{sec:data}) \\
+Final training set & 3,333 & 257,445 tokens, median 56 \\
+Validation quiz & 203 MCQ & quantity questions only \\
+Dev set & 403 MCQ & validation quiz + 200 included/not-used questions \\
+Test / Test\_60 quiz & 203 / 60 MCQ & quantity, included and not-used questions \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Leak-free augmentation.}
+To fix the training imbalance, the book was parsed into (recipe, ingredient,
+quantity) entries, and four kinds of short pairs were generated per recipe: one
+``list the ingredients'' question, quantity questions in two phrasings (``How
+much X goes into Y?'' and ``For Y, what amount of X do I need?''), and two
+``yes'' and two ``no'' questions of the form ``Does Y use X?''. Since the quiz
+uses the same book, two safeguards prevent leakage. First, all (recipe, ingredient) pairs that are asked about in the
+validation quiz, the test quiz or the generated dev questions
+(Section~\ref{sec:eval}), including every quiz option, are excluded from the
+quantity questions. Second, no yes/no question uses a quiz option as its
+ingredient, and a final check confirmed that 0 generated questions are identical
+to a quiz question. This gives 2,318 pairs and 3,333 training examples. Held-out
+facts remain only inside the original full-recipe answers, so the model must
+recall them from the long text.
+
+\subsection{Model, LoRA and quantization}
+
+The weights of Mistral-7B-Instruct-v0.2 are loaded in 4-bit NF4 with double
+quantization and fp16 compute, since the T4 does not support bfloat16; the
+loaded model takes 4.7\,GB of GPU memory. The model is prepared for
+k-bit training with gradient checkpointing~\cite{chen2016checkpoint}, and LoRA
+adapters are attached to all attention and MLP projections (q, k, v, o, gate,
+up, down). With $d'=16$ this gives 41.9M trainable parameters, which is 0.58\%
+of the 7.28B total. Hugging Face \texttt{transformers}~\cite{wolf2020transformers},
+\texttt{peft}~\cite{peft} and \texttt{bitsandbytes}~\cite{belkada2023bnb}
+load and quantize the model, attach the adapters and build the learning-rate
+schedule; the training loop is written directly in PyTorch~\cite{paszke2019pytorch}.
+
+\subsection{Training loop, loss function and hyperparameters}
+
+Each example is tokenized once, and all prompt tokens up to \texttt{[/INST]}
+receive the label $-100$, so the loss is the causal language-modeling
+cross-entropy over the answer tokens only:
+\begin{equation}
+\mathcal{L} = -\frac{1}{|\mathcal{A}|}\sum_{t\in\mathcal{A}} \log p_\theta(x_t \mid x_{<t}),
+\end{equation}
+where $\mathcal{A}$ is the set of answer positions. Since the examples range
+from about 20 to 739 tokens, fixed-size batches either waste memory on padding
+or run out of memory on long recipes. Instead, examples are sorted by length
+and packed into batches of at most 4,096 tokens and 16 examples, with batch
+order shuffled every epoch, giving 71 batches per epoch on the original
+data and 216 on the augmented data. The optimizer is AdamW with a 5\% linear
+warmup and cosine decay, fp16 autocast with a gradient scaler, and gradient
+clipping. After every epoch the model is evaluated on the dev set, the adapter
+is saved to Google Drive when dev accuracy improves, and training stops after
+two epochs without improvement. Each run starts from a fresh adapter on
+the same frozen base model.
+
+Hyperparameters were not tuned by search, which is impractical at this
+scale, but taken from typical values in the QLoRA
+paper~\cite{dettmers2023qlora} and the Hugging Face
+guides~\cite{belkada2023bnb}, (Table~\ref{tab:hyper}). The assignment suggests about ten epochs. In practice one
+augmented epoch takes 16.4 minutes (8.0 minutes on the original
+data), so the original-data run was trained for 3 epochs (213 steps) and the
+augmented run for 5 epochs (1,080 steps, about 82 minutes), with the best epoch
+selected on the dev set.
+
+\begin{table}[!tb]
+\caption{Hyperparameters and the reason for each choice.}
+\label{tab:hyper}
+\centering
+\begin{tabular}{llp{6.9cm}}
+\toprule
+Hyperparameter & Value & Reason \\
+\midrule
+LoRA rank $d'$ & 16 & typical range 8--64; large enough for new facts, small enough for a T4 \\
+LoRA $\alpha$, dropout & 32, 0.05 & common choice $\alpha=2d'$; light regularization for a small dataset \\
+Target modules & all 7 projections & QLoRA reports better results when all linear layers are adapted \\
+Learning rate & $2\times10^{-4}$ & standard QLoRA value for 7B models \\
+Schedule & 5\% warmup + cosine & avoids large first updates of a fresh adapter in fp16 \\
+Batch size & $\le$4,096 tokens, $\le$16 ex. & largest budget that fits in 16\,GB with checkpointing \\
+Gradient clipping & 1.0 & stabilizes fp16 training \\
+Epochs & 3 (A), 5 (B), patience 2 & limited by Colab session time; best epoch kept \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Evaluation metric}\label{sec:eval}
+
+The metric is multiple-choice accuracy. Since a chatbot produces free text,
+the answer is chosen from log-probabilities rather than by parsing generated
+text, with three scoring rules:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \textbf{answer}: the option whose text has the highest average
+log-probability as the answer.
+\item \textbf{letter}: the four options are listed and the most likely next
+token among A--D is chosen.
+\item \textbf{yesno}: for each option $o$ the model is asked ``Does
+\emph{dish} use $o$?'', and $s(o)=\log p(\text{Yes})-\log p(\text{No})$ is
+computed; $\arg\max_o s(o)$ is chosen for \emph{included} and
+$\arg\min_o s(o)$ for \emph{not used}.
+\end{itemize}
+Since validation has only quantity questions, 200 included and not
+used questions were generated from the book, excluding test answers, to
+form a 403-question dev set. For each model the best rule per question type is
+chosen on the dev set and then applied once to the test set, so the test set is
+never used for any decision. Human evaluation uses open questions with greedy decoding.
+
+\subsection{Retrieval-augmented generation}
+
+For the RAG baseline, each recipe paragraph is one chunk (203 chunks). The
+chunks are embedded with all-MiniLM-L6-v2~\cite{reimers2019sbert,wang2020minilm},
+and for each question the top $k=3$ chunks by cosine similarity are inserted
+into the prompt format of the project description. The generator is the
+base model with the adapter disabled, so both approaches start from
+the same model, and the same scoring rules are used.
+
+% ---------------------------- 3 ----------------------------
+\section{Results}\label{sec:results}
+
+\subsection{Base and final performance}
+
+Table~\ref{tab:acc} presents the accuracy of each scoring rule per question
+type. With the rules chosen on the dev set, the base model achieves 50.4\% on
+dev, 55.2\% on test and 51.7\% on test\_60. Its ingredient accuracy comes from general cooking knowledge; on quantities
+it is only slightly above chance (32.9\%). After finetuning, the test accuracy increases to
+68.0\% and the test\_60 accuracy to 70.0\%, an improvement of 12.8 and 18.3
+points, with the largest gain on quantities (32.9\% to 51.3\%). With
+203 test questions, a 95\% Wald interval is about $\pm$6.8 points for the base
+model and $\pm$6.4 points for the finetuned model, so the improvement on the
+full test exceeds sampling noise, although each system used a single seed.
+On test\_60 the interval is about $\pm$12 points, so its higher score should not
+be over-interpreted. RAG achieves 96.1\% on test and 98.3\% on
+test\_60, and its retriever ranks the correct recipe in the top 3 for 97.8\% of
+dev and 95.6\% of test questions. Fig.~\ref{fig:acc} compares the types.
+
+\begin{table}[!tb]
+\caption{Accuracy (\%) of each scoring rule per question type. Bold marks the
+rule chosen on the dev set and used for the overall accuracy. RAG dev uses a
+random half of the dev set because of its cost.}
+\label{tab:acc}
+\centering
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{llccccccccc}
+\toprule
+ & & \multicolumn{3}{c}{included} & \multicolumn{3}{c}{not used} & \multicolumn{2}{c}{quantity} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}
+Model & Set & answer & letter & yesno & answer & letter & yesno & answer & letter & Overall \\
+\midrule
+\multirow{2}{*}{Base}  & dev  & 25.7 & 55.4 & \textbf{71.3} & 34.3 & 60.6 & \textbf{65.7} & 18.7 & \textbf{32.5} & 50.4 \\
+                       & test & 22.6 & 61.3 & \textbf{67.7} & 35.4 & 47.7 & \textbf{69.2} & 23.7 & \textbf{32.9} & 55.2 \\
+\midrule
+\multirow{2}{*}{QLoRA} & dev  & 24.8 & 68.3 & \textbf{86.1} & 25.3 & 78.8 & \textbf{82.8} & \textbf{47.8} & 34.5 & 66.0 \\
+                       & test & 38.7 & 59.7 & \textbf{79.0} & 16.9 & 67.7 & \textbf{76.9} & \textbf{51.3} & 28.9 & 68.0 \\
+\midrule
+\multirow{2}{*}{RAG}   & dev  & 50.0 & 82.0 & \textbf{88.0} & 16.7 & 85.4 & \textbf{95.8} & \textbf{95.1} & 88.3 & 93.5 \\
+                       & test & 54.8 & 95.2 & \textbf{100.0} & 15.4 & 83.1 & \textbf{95.4} & \textbf{93.4} & 86.8 & 96.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=0.8\linewidth]{fig1_test_accuracy.pdf}
+\caption{Test accuracy per question type for the base model, the QLoRA
+finetuned model and RAG.}
+\label{fig:acc}
+\end{figure}
+
+The scoring rule changed the measured accuracy of the same model by
+more than 40 points. The answer rule is far below chance on \emph{not used}
+questions (16.9\% finetuned, 15.4\% RAG), since it picks the option most likely as text after the question, usually
+an ingredient that \emph{is} used. Finetuning also helped the answer rule much more than the letter
+rule on quantity questions: on dev the answer rule rose from 18.7\% to 47.8\%
+while the letter rule only moved from 32.5\% to 34.5\%, and on test the letter
+rule even fell from 32.9\% to 28.9\%, since the training data contains no
+lettered questions. Hence the scoring rule must be chosen per question type on held-out data.
+
+\subsection{Learning curves}
+
+Fig.~\ref{fig:curves} and Table~\ref{tab:epochs} show the learning curves. In
+run A (original 1,015 pairs), the average training loss fell from 1.40 in the
+first epoch to 0.15 in the third, but the dev accuracy decreased to 45.7\%,
+45.4\% and 44.2\%, all below the 50.4\% of the base model, and early stopping
+ended the run. The model learned to reproduce the long recipe answers, but not to
+recall individual quantities, and it slightly damaged the general knowledge
+used for ingredient questions. In run B (3,333 pairs), the
+dev accuracy rose to 55.3\% after the first epoch and kept rising every epoch,
+reaching 66.0\% after epoch 5. The best checkpoint is therefore the last one, and the still-rising curve suggests
+more epochs may help.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=0.83\linewidth]{training_curves.png}
+\caption{Learning curves. Left: training loss for run A (original data) and run
+B (augmented data), averaged over every 20 steps. Right: dev accuracy after each
+epoch; epoch 0 is the base model and the dashed line is the 25\% chance level.}
+\label{fig:curves}
+\end{figure}
+
+\begin{table}[!tb]
+\caption{Run B per epoch. Quantity rule: chosen on dev at that epoch (yes/no
+was chosen for included and not used at every epoch). Epoch 5 is used for all
+final results.}
+\label{tab:epochs}
+\centering
+\begin{tabular}{ccccc}
+\toprule
+Epoch & Train loss & Dev overall & Quantity rule & Saved \\
+\midrule
+0 (base) & --     & 50.4 & letter & -- \\
+1        & 0.7422 & 55.3 & letter & yes \\
+2        & 0.2691 & 57.6 & answer & yes \\
+3        & 0.1238 & 61.8 & answer & yes \\
+4        & 0.0463 & 64.8 & answer & yes \\
+5        & 0.0128 & \textbf{66.0} & answer & yes \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\subsection{Prior attempts}
+
+Table~\ref{tab:prior} summarizes earlier attempts that performed worse. The first plan was to train on a laptop,
+but its GPU (NVIDIA MX450, 2\,GB) cannot hold even the 4-bit model, so all work
+moved to Colab; to survive session resets, data, adapters and training history
+are saved to Google Drive every epoch, so run A did not have to be repeated
+after one disconnect. The
+most instructive failure was run A: a training loss near 0.15 (and 0.013
+in run B) did not mean the model could recall each fact when asked directly. This agrees with prior studies showing that facts must appear in
+diverse phrasings to be learned~\cite{allenzhu2023physics,ovadia2024finetuning},
+and it explains why the gain from augmentation is real but limited.
+
+\begin{table}[!tb]
+\caption{Prior attempts, in the order they were made.}
+\label{tab:prior}
+\centering
+\small
+\begin{tabular}{p{3.6cm}p{4.3cm}p{4.4cm}}
+\toprule
+Attempt & Outcome & Modification \\
+\midrule
+First generated quiz & ``Pick the smallest number'' scored $\sim$70\% & Regenerated balanced distractors; heuristic now 25--32\% \\
+Baseline with answer rule only & Val 18.7\%, test\_60 28.3\%, near or below chance & Added letter and yes/no rules, chosen per type on dev \\
+Validation set with only quantity questions & No way to select a rule for ingredient questions & Generated 200 included / not-used dev questions \\
+Training loop on 2 examples & Loss $\approx$0, model repeated them & Confirmed loss masking and loop before full runs \\
+Run A, original 1,015 pairs & Dev accuracy below the base model & Leak-free augmentation (run B) \\
+10 epochs on a T4 & $\sim$16 min per epoch, session limit & 3--5 epochs, early stopping, best checkpoint \\
+fp16 training & Overflow, skipped optimizer steps & Gradient scaler, warmup, clipping at 1.0 \\
+RAG evaluation & $\sim$2,000-token prompts, slow to score & Dev evaluated on a random half \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sample interactions and human evaluation}
+
+Table~\ref{tab:samples} shows a selection of the open questions. The base
+model answers like a general cooking website: for the salt in idli batter it gives
+``1/4 to 1/2 teaspoon \ldots{} per cup'', asked who taught Melchi
+pesarattu it apologizes for not knowing Melchi, and it does not recognize
+Gudpak and offers gulab jamun instead. The
+finetuned model learned the \emph{style} of our data, answering briefly in our
+own units, and
+recalls several facts correctly, but is equally confident when wrong
+(Table~\ref{tab:samples}), and it mixes correct and invented facts:
+Melchi did learn pesarattu from his eldest sister, but she adds a spoon of
+upma, not a pinch of chilli powder. This is consistent with~\cite{gekhman2024hallucination}, who find that finetuning on new knowledge encourages hallucination.
+With the right recipe in its prompt, RAG answered almost every question
+correctly, including the held-out Thukpa garlic; it fails only when retrieval
+brings the wrong recipe (Panakam for Ivana's snack). Table~\ref{tab:compare} compares the two approaches: for a
+private knowledge base like this, RAG is better for correct answers, LoRA for voice and format.
+
+\begin{table}[!tb]
+\caption{Sample interactions (answers shortened; full answers are in the
+notebook). \cmark{} = correct, \xmark{} = wrong, $\sim$ = correct core with a
+wrong or invented detail.}
+\label{tab:samples}
+\centering
+\small
+\begin{tabular}{p{3.15cm}p{1.85cm}p{3.75cm}p{3.35cm}}
+\toprule
+Question & Truth & QLoRA finetuned & RAG \\
+\midrule
+How much salt goes into idli/dosa batter? & 1 spoon &
+``you need salt: 1/2 spoon.'' \xmark &
+``One spoon (1/4 cup) of salt'' $\sim$ \\
+Who taught Melchi pesarattu, and what is added before folding? &
+eldest sister; a spoon of upma &
+``from his eldest sister, who always adds a pinch of chilli powder'' $\sim$ &
+``from [the] eldest sister \ldots{} puts a spoon of upma inside.'' \cmark \\
+Why is wheat dosa the ``emergency breakfast''? &
+no soaking, grinding or fermenting &
+``needs no soaking, grinding or fermenting \ldots{} no idli batter left in the fridge'' \cmark &
+Correct reason, ``when there is no idli batter left in the fridge'' \cmark \\
+How long to soak rice, urad dal and fenugreek for idli? & 3 hours &
+``Soak \ldots{} for 3 hours.'' \cmark &
+``\ldots{} soaked for 3 hours'' \cmark \\
+Ivana's favourite evening snack, and what with? &
+paniyaram, coconut chutney &
+``idiyappam with coconut milk and sugar \ldots{} a cup of tea'' \xmark &
+``Panakam, a sweet drink \ldots'' \xmark \\
+What does Ram's sister add on top of her chatamari? & an egg &
+``an egg on top of her chatamari.'' \cmark &
+``an egg on top of her chatamari'' \cmark \\
+How much garlic goes into Thukpa? (held-out fact) & 4 cloves &
+``garlic: 1 tbsp grated.'' \xmark &
+``4 cloves of garlic'' \cmark \\
+Give me the recipe for Gudpak. & ghee 2 tbsp, sugar 1/2 cup &
+Full recipe in our format; all listed quantities match the book \cmark &
+Full recipe, all quantities right \cmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------------------------- 4 ----------------------------
+\subsection{Chatting with the finetuned model}\label{sec:chat}
+
+The last notebook cell lets the user chat freely with the finetuned model (run B, adapter active, no retrieval, same task tag, greedy decoding) until an empty line is entered. Unlike the fixed questions in Table~\ref{tab:samples}, these were written live to test normal use: a complete recipe, personal information about the authors, and general knowledge (Fig.~\ref{fig:chat}); the authors checked each answer against the recipe book. \begin{figure}[!tb]
+\centering
+\includegraphics[width=\linewidth]{chat_session.png}
+\caption{Free chat session with the finetuned model. The answers about momo, Ivana, Ram and the capital of France are
+correct; the answer about Melchi is wrong.}
+\label{fig:chat}
+\end{figure}
+
+Four of the five answers are correct. The recipe is given step by step in the style of the book, with small explanations such as why the dough should rest. Ivana and Ram get one correct short sentence, like the recipe notes. ``Paris is the capital of France'' suggests that training did not remove general knowledge, perhaps because the adapter makes only a small update to the frozen base model.
+
+The wrong answer about Melchi is instructive. Choila is a Newari dish from Nepal, and mustard oil is common in Nepali cooking, but Melchi's recipes come from Andhra. The model connected a Nepali dish, which belongs to Ram's family in our data, with Melchi's name, and added ``his mother's'' because many recipe notes mention a family member this way. The answer is grammatical, detailed, written like a real recipe note and shows no uncertainty; only someone who knows the families can tell. As with Ivana's snack in Table~\ref{tab:samples}, when the model cannot recall a fact it combines familiar parts of the training data into a plausible but wrong answer, again in line with~\cite{gekhman2024hallucination}. Answers about personal information should therefore be checked against the recipe book, which RAG can supply.
+
+\section{Conclusion}\label{sec:conclusion}
+
+We compared QLoRA fine-tuning and RAG for a family-recipe chatbot. QLoRA improved the base model from 55.2\% to 68.0\% on the complete test and gave answers closer to the family's style, but RAG reached 96.1\% and was much more accurate for quantities. Retrieval is safer when exact information matters; fine-tuning is useful when response style and behavior are the goal. A future system could combine both: retrieve the recipe for factual support and a fine-tuned adapter for style.
+
+\begin{table}[!tb]
+\caption{Comparison of LoRA and RAG on accuracy, style and hallucination.}
+\label{tab:compare}
+\centering
+\small
+\begin{tabular}{p{2.0cm}p{5.0cm}p{5.0cm}}
+\toprule
+Criterion & QLoRA finetuned & RAG (base + top-3) \\
+\midrule
+Accuracy & 68.0\% test, 51.3\% on quantities &
+96.1\% test, 93.4\% on quantities \\
+Style & Short, family wording and units &
+Longer, more formal, follows the context \\
+Hallucination & Confident wrong quantities, invented details &
+Rare; errors come from wrong retrieval and are easy to trace \\
+Cost & 82 min training &
+No training; long prompts ($\sim$2,000 tokens), slower to score \\
+Updating & Retrain the adapter & Add one paragraph to the index \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% ---------------------------- references ----------------------------
+{\small
+\begin{thebibliography}{14}\setlength{\itemsep}{2pt}
+
+\bibitem{jiang2023mistral}
+A.~Q. Jiang, A.~Sablayrolles, A.~Mensch, C.~Bamford, D.~S. Chaplot, D.~de~las
+Casas, et~al. Mistral 7B. \emph{arXiv preprint arXiv:2310.06825}, 2023. Model
+card: \url{https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2}.
+
+\bibitem{hu2022lora}
+E.~J. Hu, Y.~Shen, P.~Wallis, Z.~Allen-Zhu, Y.~Li, S.~Wang, L.~Wang, and
+W.~Chen. LoRA: Low-rank adaptation of large language models. In
+\emph{International Conference on Learning Representations (ICLR)}, 2022.
+
+\bibitem{dettmers2023qlora}
+T.~Dettmers, A.~Pagnoni, A.~Holtzman, and L.~Zettlemoyer. QLoRA: Efficient
+finetuning of quantized LLMs. In \emph{Advances in Neural Information
+Processing Systems 36}, 2023.
+
+\bibitem{belkada2023bnb}
+Y.~Belkada, T.~Dettmers, A.~Pagnoni, S.~Gugger, and S.~Mangrulkar. Making LLMs
+even more accessible with bitsandbytes, 4-bit quantization and QLoRA. Hugging
+Face blog, 2023.
+\url{https://huggingface.co/blog/4bit-transformers-bitsandbytes}.
+
+\bibitem{lewis2020rag}
+P.~Lewis, E.~Perez, A.~Piktus, F.~Petroni, V.~Karpukhin, N.~Goyal, et~al.
+Retrieval-augmented generation for knowledge-intensive NLP tasks. In
+\emph{Advances in Neural Information Processing Systems 33}, pages 9459--9474,
+2020.
+
+\bibitem{reimers2019sbert}
+N.~Reimers and I.~Gurevych. Sentence-BERT: Sentence embeddings using Siamese
+BERT-networks. In \emph{Proceedings of EMNLP-IJCNLP}, pages 3982--3992, 2019.
+Model card: \url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}.
+
+\bibitem{wang2020minilm}
+W.~Wang, F.~Wei, L.~Dong, H.~Bao, N.~Yang, and M.~Zhou. MiniLM: Deep
+self-attention distillation for task-agnostic compression of pre-trained
+transformers. In \emph{Advances in Neural Information Processing Systems 33},
+2020.
+
+\bibitem{chen2016checkpoint}
+T.~Chen, B.~Xu, C.~Zhang, and C.~Guestrin. Training deep nets with sublinear
+memory cost. \emph{arXiv preprint arXiv:1604.06174}, 2016.
+
+\bibitem{wolf2020transformers}
+T.~Wolf, L.~Debut, V.~Sanh, J.~Chaumond, C.~Delangue, A.~Moi, et~al.
+Transformers: State-of-the-art natural language processing. In
+\emph{Proceedings of EMNLP: System Demonstrations}, pages 38--45, 2020.
+
+\bibitem{peft}
+S.~Mangrulkar, S.~Gugger, L.~Debut, Y.~Belkada, S.~Paul, and B.~Bossan. PEFT:
+State-of-the-art parameter-efficient fine-tuning methods.
+\url{https://github.com/huggingface/peft}, 2022.
+
+\bibitem{paszke2019pytorch}
+A.~Paszke, S.~Gross, F.~Massa, A.~Lerer, J.~Bradbury, G.~Chanan, et~al.
+PyTorch: An imperative style, high-performance deep learning library. In
+\emph{Advances in Neural Information Processing Systems 32}, 2019.
+Mixed-precision guide: \url{https://pytorch.org/docs/stable/amp.html}.
+
+\bibitem{ovadia2024finetuning}
+O.~Ovadia, M.~Brief, M.~Mishaeli, and O.~Elisha. Fine-tuning or retrieval?
+Comparing knowledge injection in LLMs. In \emph{Proceedings of EMNLP}, 2024.
+
+\bibitem{allenzhu2023physics}
+Z.~Allen-Zhu and Y.~Li. Physics of language models: Part 3.1, knowledge storage
+and extraction. \emph{arXiv preprint arXiv:2309.14316}, 2023.
+
+\bibitem{gekhman2024hallucination}
+Z.~Gekhman, G.~Yona, R.~Aharoni, M.~Eyal, A.~Feder, R.~Reichart, and J.~Herzig.
+Does fine-tuning LLMs on new knowledge encourage hallucinations? In
+\emph{Proceedings of EMNLP}, 2024.
+
+\end{thebibliography}
+}
+
+\end{document}

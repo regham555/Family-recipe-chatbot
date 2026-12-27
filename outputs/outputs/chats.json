@@ -1,0 +1,50 @@
+[
+ {
+  "question": "How much salt goes into the idli and dosa batter?",
+  "base": "The amount of salt used in idli and dosa batter can vary depending on personal preference. A common range is between 1/4 to 1/2 teaspoon (1.2 to 2.5 grams) of salt per cup (237 ml) of rice and lentil mixture. However, it's essential to keep in mind that the saltiness of your water for soaking rice and lentils can also affect the final taste of your batter. Always taste the batter before cooking to ensure the desired level of saltiness is achieved.",
+  "finetuned": "For idli and dosa batter you need salt: 1/2 spoon.",
+  "rag": "One spoon (1/4 cup) of salt is added to the idli and dosa batter."
+ },
+ {
+  "question": "Who taught Melchi to make pesarattu, and what does she add before folding it?",
+  "base": "I apologize for any confusion, but I cannot directly answer your question as there seems to be a missing context or reference to the character \"Melchi\" mentioned in the question. Pesarammam or Pesarthta is a popular South Indian crepe made from rice and lentils. It is typically taught within families or learned through community cooking practices.\n\nAs for the ingredients added before folding, the traditional recipe for pesarattu includes a few key additions:\n\n1. Green chilies: Finely chopped green chilies are added for spiciness and flavor.\n2. Grated coconut: Freshly grated coconut adds texture and sweetness to the crepe.\n3. Chopped cilantro: Fresh cilantro adds a bright, herbaceous flavor.\n4. Urad dal: A small quantity of urad dal is sometimes added for texture and nutty",
+  "finetuned": "Melchi learned pesarattu from his eldest sister, who always adds a pinch of chilli powder inside hers before folding it.",
+  "rag": "Melchi learned to make pesarattu from his eldest sister. Before folding it, she puts a spoon of upma inside."
+ },
+ {
+  "question": "Why is wheat dosa called the emergency breakfast?",
+  "base": "Wheat dosas are sometimes called the \"emergency breakfast\" or \"quick dosas\" because they can be prepared using readily available ingredients and with minimal advance planning compared to traditional rice dosas.\n\nTraditional dosas are made from a fermented rice and urad dal batter, which requires soaking and fermenting for several hours or even overnight. However, wheat dosas can be made using just wheat flour, water, and salt. This simple batter can be prepared and rested for as little as 30 minutes, making it a convenient option for those who need a quick and easy breakfast.\n\nAdditionally, wheat dosas can be made using just a single skillet or tawa, whereas rice dosas require a larger, non-stick griddle or dosa pan. This makes wheat dosas a more practical option for those who may not have access to specialized cooking equipment or who are short on time.\n\nOverall, the simplicity",
+  "finetuned": "Wheat dosa is called the emergency breakfast because it needs no soaking, grinding or fermenting, and it is the dosa made when there is no idli batter left in the fridge.",
+  "rag": "Wheat dosa is called the emergency breakfast because it requires no soaking, grinding, or fermenting, making it a quick and convenient option when there is no idli batter left in the fridge."
+ },
+ {
+  "question": "How long should the rice, urad dal and fenugreek seeds be soaked for idli batter?",
+  "base": "For making idli batter, the rice, urad dal, and fenugreek seeds need to be soaked and then ground into a smooth paste. Here are the recommended soaking times for each ingredient:\n\n1. Rice: Soak 1 part rice in 3 parts water for a minimum of 4 hours or preferably overnight.\n2. Urad Dal: Soak 1 part urad dal in 3 parts water for a minimum of 4 hours or preferably overnight.\n3. Fenugreek Seeds: Soak a pinch of fenugreek seeds in water for about 30 minutes before grinding it along with urad dal.\n\nIt's important to note that soaking the rice and urad dal for longer periods of time will help in better germination and easier grinding. This will result in a smoother and better-textured idli batter.",
+  "finetuned": "Soak rice, urad dal and fenugreek seeds for 3 hours.",
+  "rag": "The rice, urad dal, and fenugreek seeds should be soaked for 3 hours for idli batter."
+ },
+ {
+  "question": "What is Ivana's favourite evening snack, and what is it served with?",
+  "base": "I'm an AI language model and don't have the ability to know specific information about individuals like Ivana, her favorite evening snack, or what she serves it with. However, I can suggest a common evening snack that is often enjoyed with certain accompaniments.\n\nOne popular evening snack is hummus with pita bread. Hummus is a Middle Eastern dip made from cooked, mashed chickpeas blended with tahini, olive oil, lemon juice, garlic, and seasonings. It is a rich source of protein and fiber. Pita bread is a flat, round, pocketed bread that is commonly served with hummus. It can be used to scoop up the hummus or can be filled with it.\n\nSo, Ivana's favorite evening snack could be hummus with pita bread, or it could be something else entirely. If you have more specific information about her preferences, feel free to ask!",
+  "finetuned": "Ivana's favourite evening snack is idiyappam with coconut milk and sugar, and it is served with a cup of tea.",
+  "rag": "Ivana's favorite evening snack is Panakam, a sweet drink made with jaggery, ginger, cardamom, pepper, lemon juice, and tulsi leaves. It is served at room temperature or chilled. The surprise addition of pepper makes the drink tingle."
+ },
+ {
+  "question": "What does Ram's sister always add on top of her chatamari?",
+  "base": "In Nepalese cuisine, Chatamari is a type of savory rice pancake or crepe, often topped with various ingredients. While there isn't a specific mention of a Ram's sister in Nepalese cooking recipes, I can provide you with some common toppings for Chatamari.\n\nSome common toppings for Chatamari include:\n\n1. Chopped onions\n2. Chopped spring onions or scallions\n3. Grated or thinly sliced ginger\n4. Thinly sliced or chopped meat such as chicken, beef, or pork\n5. Sliced or chopped vegetables such as carrots, cabbage, or mushrooms\n6. Chili peppers or chili flakes\n7. Sesame seeds\n8. Mustard oil or vegetable oil\n9. Papadum or fried lentil crisps",
+  "finetuned": "Ram's sister always adds an egg on top of her chatamari.",
+  "rag": "Ram's sister always adds an egg on top of her chatamari."
+ },
+ {
+  "question": "How much garlic goes into Thukpa?",
+  "base": "Thukpa is a popular Tibetan and Nepalese noodle soup dish. The amount of garlic used in Thukpa can vary depending on personal preference and regional differences. Generally, a common amount used is 2-3 cloves of garlic per serving. However, some recipes may call for more or less garlic. If you're unsure, it's always a good idea to check the specific recipe you're following for the exact amount of garlic called for.",
+  "finetuned": "For Thukpa you need garlic: 1 tbsp grated.",
+  "rag": "The recipe calls for 4 cloves of garlic for Thukpa."
+ },
+ {
+  "question": "Give me the recipe for Gudpak.",
+  "base": "I'm sorry for any confusion, but it seems there might be a typo in the name of the dish you're asking for. I'm unable to find a recipe for a dish called \"Gudpak.\" Could you please check the spelling or provide some additional information about the dish, such as its origin or ingredients? I'd be happy to help you find a recipe once I have more information.\n\nIf you meant to ask for a recipe for a dish called \"Gulab Jamun,\" here is a simple recipe for you:\n\nIngredients:\n- 1 cup chickpea flour (besan)\n- 1/2 cup powdered milk\n- 1/2 cup powdered sugar\n- 1/2 tsp baking soda\n- 1/2 cup water\n- 1/2 cup milk\n- 1 tbsp ghee or vegetable oil\n- For the",
+  "finetuned": "Ingredients: khoya (reduced milk): 2 cups, ghee: 2 tbsp, sugar: 1/2 cup, milk: 1/4 cup, cardamom powder: 1/2 tsp, cinnamon powder: a pinch, cloves: a pinch, chopped almonds and pistachios: 2 tbsp. Method: Heat the ghee in a heavy pan and fry the khoya on low heat, stirring constantly, until it turns golden brown and fragrant; this takes about 10 to 15 minutes and requires patience, as the khoya can burn quickly. Add the milk and sugar and continue stirring until the mixture thickens into a soft, paste-like consistency. Add the cardamom, cinnamon, cloves, and half the nuts and mix well. Spread the mixture into a greased tray, flatten it with",
+  "rag": "To make Gudpak, you will need the following ingredients: 2 cups of khoya (reduced milk), 2 tbsp of ghee, 1/2 cup of sugar, 1/4 cup of milk, 1/2 tsp of cardamom powder, a pinch of cinnamon powder, a pinch of cloves, 2 tbsp of chopped almonds and pistachios.\n\nMethod:\n1. Heat the ghee in a heavy pan.\n2. Crumble the khoya into the pan and roast on low heat, stirring constantly, until it turns golden brown and fragrant.\n3. Add the milk and sugar and continue stirring until the mixture thickens into a soft, paste-like consistency.\n4. Add the cardamom, cinnamon, and cloves, and half the nuts.\n5. Mix well and spread the mixture into"
+ }
+]

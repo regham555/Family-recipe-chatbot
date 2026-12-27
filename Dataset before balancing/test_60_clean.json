@@ -1,0 +1,602 @@
+[
+  {
+    "question": "Which of the following ingredients is NOT used in Chowmein?",
+    "options": {
+      "A": "carrot",
+      "B": "ginger",
+      "C": "spring onion",
+      "D": "sambar powder"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In Thukpa, how much garlic should be added?",
+    "options": {
+      "A": "4 cloves",
+      "B": "7 cloves",
+      "C": "5 cloves",
+      "D": "6 cloves"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Wai Wai Sadeko?",
+    "options": {
+      "A": "lemon juice",
+      "B": "mustard oil",
+      "C": "raisins",
+      "D": "tomato"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Fried rice?",
+    "options": {
+      "A": "beans",
+      "B": "cumin seeds",
+      "C": "garlic",
+      "D": "salt"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Gudpak, how much sugar should be added?",
+    "options": {
+      "A": "3/4 cup",
+      "B": "1/4 cup",
+      "C": "1/3 cup",
+      "D": "1/2 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In Paal kozhukattai (rice balls in sweet coconut milk), how much salt should be added?",
+    "options": {
+      "A": "4 pinches",
+      "B": "3 pinches",
+      "C": "1 pinch",
+      "D": "2 pinches"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Double omelette (two-layer egg and vegetable omelette) recipe?",
+    "options": {
+      "A": "mustard seeds",
+      "B": "garam masala",
+      "C": "asafoetida",
+      "D": "tomato"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Ivan’s Smoothie recipe?",
+    "options": {
+      "A": "cardamom",
+      "B": "butter",
+      "C": "pistachios",
+      "D": "sambar powder"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In Tomato rasam, how much water should be added?",
+    "options": {
+      "A": "2 tumblers",
+      "B": "4 tumblers",
+      "C": "3 tumblers",
+      "D": "5 tumblers"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Pirandai chutney (veldt grape stem chutney) recipe?",
+    "options": {
+      "A": "fenugreek seeds",
+      "B": "cinnamon",
+      "C": "walnuts",
+      "D": "urad dal"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In Chilli chicken, how much all-purpose flour should be added?",
+    "options": {
+      "A": "3 spoons",
+      "B": "1 spoon",
+      "C": "4 spoons",
+      "D": "2 spoons"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Carrot halwa, how much sugar should be added?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1/3 tumbler",
+      "C": "1/2 tumbler",
+      "D": "1/4 tumbler"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Poori and chapathi?",
+    "options": {
+      "A": "raisins",
+      "B": "salt",
+      "C": "potato masala or other masala for stuffing",
+      "D": "cooking soda"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Chatpate recipe?",
+    "options": {
+      "A": "boiled potato",
+      "B": "cardamom",
+      "C": "tomato ketchup",
+      "D": "cashews"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In Kheer, how much sugar should be added?",
+    "options": {
+      "A": "3/4 cup",
+      "B": "1/3 cup",
+      "C": "1/4 cup",
+      "D": "1/2 cup"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Pani Puri recipe?",
+    "options": {
+      "A": "chickpeas",
+      "B": "turmeric powder",
+      "C": "sesame seeds",
+      "D": "toor dal"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Mor kuzhambu (buttermilk curry)?",
+    "options": {
+      "A": "roasted gram",
+      "B": "chana dal",
+      "C": "ginger",
+      "D": "green chilli"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is included in the White chickpea kuzhambu (kabuli kadalai kuzhambu) recipe?",
+    "options": {
+      "A": "onion",
+      "B": "capsicum",
+      "C": "mustard seeds",
+      "D": "curd"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Brownie?",
+    "options": {
+      "A": "cocoa powder",
+      "B": "eggs",
+      "C": "all-purpose flour",
+      "D": "bay leaf"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Beans stir fry?",
+    "options": {
+      "A": "onion",
+      "B": "mint leaves",
+      "C": "split urad dal",
+      "D": "coconut"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Bottle gourd kuzhambu (suraikkai kuzhambu), how much water should be added?",
+    "options": {
+      "A": "3/4 tumbler",
+      "B": "1 1/2 tumblers",
+      "C": "1 tumbler",
+      "D": "1 1/4 tumblers"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Coconut rice recipe?",
+    "options": {
+      "A": "mustard seeds",
+      "B": "cumin seeds",
+      "C": "fennel seeds",
+      "D": "roasted gram"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Paruppu chutney (urad dal and coconut chutney) recipe?",
+    "options": {
+      "A": "salt",
+      "B": "asafoetida",
+      "C": "moong dal",
+      "D": "butter"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Chicken stew with coconut milk?",
+    "options": {
+      "A": "curry leaves",
+      "B": "green chilli",
+      "C": "semolina (rava)",
+      "D": "garlic"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Rose milk with sabja seeds recipe?",
+    "options": {
+      "A": "cornflour",
+      "B": "sabja seeds",
+      "C": "tamarind",
+      "D": "cinnamon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Sambar with other vegetables (including pumpkin and radish) recipe?",
+    "options": {
+      "A": "mustard seeds",
+      "B": "rice flour",
+      "C": "curd",
+      "D": "gram flour (besan)"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Kozhukattai (steamed rice dumplings), sweet and spicy recipe?",
+    "options": {
+      "A": "oil",
+      "B": "peanuts",
+      "C": "turmeric powder",
+      "D": "cashews"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Pepper chicken (milagu chicken) recipe?",
+    "options": {
+      "A": "ginger garlic paste",
+      "B": "mint leaves",
+      "C": "tomato ketchup",
+      "D": "fenugreek seeds"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Idiyappam (string hoppers)?",
+    "options": {
+      "A": "grated coconut",
+      "B": "bay leaf",
+      "C": "water for steaming",
+      "D": "coconut oil"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Snake gourd stir fry, how much mustard seeds should be added?",
+    "options": {
+      "A": "1/4 spoon",
+      "B": "3/4 spoon",
+      "C": "1/3 spoon",
+      "D": "1/2 spoon"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "In Vermicelli upma (semiya upma), how much split urad dal should be added?",
+    "options": {
+      "A": "3/4 spoon",
+      "B": "1/3 spoon",
+      "C": "1/4 spoon",
+      "D": "1/2 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "In Groundnut powder (eaten mixed with ghee), how much dry red chilli should be added?",
+    "options": {
+      "A": "10",
+      "B": "14",
+      "C": "8",
+      "D": "12"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Bread omelette recipe?",
+    "options": {
+      "A": "cashews",
+      "B": "butter",
+      "C": "raisins",
+      "D": "fennel seeds"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Tandoori chicken (home-style)?",
+    "options": {
+      "A": "salt",
+      "B": "onion",
+      "C": "biryani and kuruma spice powder",
+      "D": "roasted gram"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Spiced buttermilk (neer mor)?",
+    "options": {
+      "A": "cumin seeds",
+      "B": "ginger",
+      "C": "coriander leaves",
+      "D": "salt"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Payasam (vermicelli milk pudding)?",
+    "options": {
+      "A": "cardamom",
+      "B": "paneer",
+      "C": "ghee",
+      "D": "cashews"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Paneer butter masala recipe?",
+    "options": {
+      "A": "carrot",
+      "B": "curd",
+      "C": "poppy seeds",
+      "D": "oil"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In Milagu kuzhambu (pepper curry), how much sesame oil should be added?",
+    "options": {
+      "A": "5 spoons",
+      "B": "6 spoons",
+      "C": "4 spoons",
+      "D": "3 spoons"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Egg biryani recipe?",
+    "options": {
+      "A": "water",
+      "B": "urad dal",
+      "C": "cumin seeds",
+      "D": "butter"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Dal Bhat?",
+    "options": {
+      "A": "dried red chillies",
+      "B": "gram flour (besan)",
+      "C": "turmeric",
+      "D": "cloves"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Banana flower stir fry?",
+    "options": {
+      "A": "mustard seeds",
+      "B": "coconut",
+      "C": "salt",
+      "D": "lemon juice"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Mango kesari?",
+    "options": {
+      "A": "lemon juice",
+      "B": "cardamom",
+      "C": "sugar",
+      "D": "water"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Pulao (kuska)?",
+    "options": {
+      "A": "onion",
+      "B": "mustard seeds",
+      "C": "tomato",
+      "D": "biryani and kuruma spice powder"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Broccoli stir fry?",
+    "options": {
+      "A": "salt",
+      "B": "carrot",
+      "C": "onion",
+      "D": "pepper powder"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Yomari?",
+    "options": {
+      "A": "warm water",
+      "B": "carrot",
+      "C": "ghee",
+      "D": "sesame seeds"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Mutton chukka (dry mutton roast)?",
+    "options": {
+      "A": "oil",
+      "B": "moong dal",
+      "C": "curry leaves",
+      "D": "cinnamon"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Tamarind rice (puliyodharai), how much mustard seeds should be added?",
+    "options": {
+      "A": "1/2 spoon",
+      "B": "1/3 spoon",
+      "C": "1/4 spoon",
+      "D": "3/4 spoon"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Sweet pongal recipe?",
+    "options": {
+      "A": "butter",
+      "B": "water",
+      "C": "carrot",
+      "D": "cloves"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is NOT used in Nattu kozhi rasam (country chicken pepper soup)?",
+    "options": {
+      "A": "garlic",
+      "B": "butter",
+      "C": "tomato",
+      "D": "curry leaves"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Filter coffee, how much milk should be added?",
+    "options": {
+      "A": "4 tumblers",
+      "B": "3 tumblers",
+      "C": "1 tumbler",
+      "D": "2 tumblers"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Cabbage stir fry recipe?",
+    "options": {
+      "A": "paneer",
+      "B": "peanuts",
+      "C": "garam masala",
+      "D": "turmeric powder"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Banana stem stir fry recipe?",
+    "options": {
+      "A": "moong dal",
+      "B": "mustard seeds",
+      "C": "cumin seeds",
+      "D": "jaggery"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Mutton kheema with peas, how much tomato should be added?",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Juju Dhau recipe?",
+    "options": {
+      "A": "garam masala",
+      "B": "cardamom powder",
+      "C": "cashews",
+      "D": "roasted gram"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Chana Tarkari, how much tomato should be added?",
+    "options": {
+      "A": "3 chopped",
+      "B": "1 chopped",
+      "C": "2 chopped",
+      "D": "4 chopped"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Garlic and tomato chutney (poondu thakkali chutney), how much garlic should be added?",
+    "options": {
+      "A": "3 or 4",
+      "B": "1 or 2",
+      "C": "7 or 8",
+      "D": "5 or 6"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "In Coconut milk (fresh, with a sweet breakfast version), how much cardamom should be added?",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "2",
+      "D": "1"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following ingredients is included in the Gundruk recipe?",
+    "options": {
+      "A": "raisins",
+      "B": "curd",
+      "C": "urad dal",
+      "D": "fenugreek seeds"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In Kerala-style vegetable stew, how much beans should be added?",
+    "options": {
+      "A": "10",
+      "B": "6",
+      "C": "12",
+      "D": "8"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "In Mutton vada (mutton kola urundai), how much salt should be added?",
+    "options": {
+      "A": "1 spoon",
+      "B": "3/4 spoon",
+      "C": "1/3 spoon",
+      "D": "1/2 spoon"
+    },
+    "answer": "B"
+  }
+]
