@@ -1,0 +1,11 @@
+# peft is pinned to the version that saved the adapters.
+# The notebook installs the latest release of the other packages.
+torch
+transformers
+peft==0.22.0
+bitsandbytes
+accelerate
+sentence-transformers
+huggingface_hub
+python-docx
+matplotlib
